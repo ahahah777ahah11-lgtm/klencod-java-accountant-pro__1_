@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "946542484199",
+    "project_id": "gen-lang-client-0693162533",
+    "storage_bucket": "gen-lang-client-0693162533.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946542484199:android:091cc2e779ae4aef12e042",
+        "android_client_info": {
+          "package_name": "com.newaccountant.pro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "946542484199-caab00a0bver82ft6e15p7ibjprk0im7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.newaccountant.pro",
+            "certificate_hash": "c7ff7a404507d6825ca28808d97ea3a6a39ec7f7"
+          }
+        },
+        {
+          "client_id": "946542484199-ssgjdobqvg2v1uephp0pi1nb28nbauqk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8I0Mt5XImcuUc-rSdUYk6rCJAUhnSmU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "946542484199-ssgjdobqvg2v1uephp0pi1nb28nbauqk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

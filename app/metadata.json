@@ -1,0 +1,6 @@
+{
+  "name": "New Accountant Pro",
+  "description": "Professional accounting and financial management application with offline-first Room SQLite and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
